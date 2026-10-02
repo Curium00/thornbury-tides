@@ -1,0 +1,684 @@
+{
+ "2026-12-01": [
+  {
+   "time": "04:12",
+   "tide": "high",
+   "height_m": 4.5
+  },
+  {
+   "time": "10:24",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "16:36",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "22:48",
+   "tide": "low",
+   "height_m": 0.4
+  }
+ ],
+ "2026-12-02": [
+  {
+   "time": "04:12",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "10:24",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "16:36",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "22:48",
+   "tide": "low",
+   "height_m": 0.7
+  }
+ ],
+ "2026-12-03": [
+  {
+   "time": "05:02",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "11:14",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "17:26",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "23:38",
+   "tide": "low",
+   "height_m": 0.5
+  }
+ ],
+ "2026-12-04": [
+  {
+   "time": "00:28",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "05:52",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "12:04",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "18:16",
+   "tide": "high",
+   "height_m": 4.4
+  }
+ ],
+ "2026-12-05": [
+  {
+   "time": "01:18",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "06:42",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "12:54",
+   "tide": "low",
+   "height_m": 1.0
+  },
+  {
+   "time": "19:06",
+   "tide": "high",
+   "height_m": 4.6
+  }
+ ],
+ "2026-12-06": [
+  {
+   "time": "02:08",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "07:32",
+   "tide": "high",
+   "height_m": 4.9
+  },
+  {
+   "time": "13:44",
+   "tide": "low",
+   "height_m": 0.4
+  },
+  {
+   "time": "19:56",
+   "tide": "high",
+   "height_m": 4.8
+  }
+ ],
+ "2026-12-07": [
+  {
+   "time": "02:58",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "08:22",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "14:34",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "20:46",
+   "tide": "high",
+   "height_m": 4.5
+  }
+ ],
+ "2026-12-08": [
+  {
+   "time": "03:48",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "09:12",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "15:24",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "21:36",
+   "tide": "high",
+   "height_m": 4.7
+  }
+ ],
+ "2026-12-09": [
+  {
+   "time": "04:38",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "10:02",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "16:14",
+   "tide": "low",
+   "height_m": 0.4
+  },
+  {
+   "time": "22:26",
+   "tide": "high",
+   "height_m": 4.3
+  }
+ ],
+ "2026-12-10": [
+  {
+   "time": "05:28",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "10:52",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "17:04",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "23:16",
+   "tide": "high",
+   "height_m": 4.5
+  }
+ ],
+ "2026-12-11": [
+  {
+   "time": "00:06",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "06:18",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "11:42",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "17:54",
+   "tide": "low",
+   "height_m": 0.6
+  }
+ ],
+ "2026-12-12": [
+  {
+   "time": "00:56",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "07:08",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "12:32",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "18:44",
+   "tide": "low",
+   "height_m": 0.7
+  }
+ ],
+ "2026-12-13": [
+  {
+   "time": "01:46",
+   "tide": "high",
+   "height_m": 4.9
+  },
+  {
+   "time": "07:58",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "13:22",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "19:34",
+   "tide": "low",
+   "height_m": 0.6
+  }
+ ],
+ "2026-12-14": [
+  {
+   "time": "02:36",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "08:48",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "14:12",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "20:24",
+   "tide": "low",
+   "height_m": 0.9
+  }
+ ],
+ "2026-12-15": [
+  {
+   "time": "03:26",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "09:38",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "15:02",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "21:14",
+   "tide": "low",
+   "height_m": 0.8
+  }
+ ],
+ "2026-12-16": [
+  {
+   "time": "04:16",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "10:28",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "15:52",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "22:04",
+   "tide": "low",
+   "height_m": 0.6
+  }
+ ],
+ "2026-12-17": [
+  {
+   "time": "05:06",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "11:18",
+   "tide": "low",
+   "height_m": 1.0
+  },
+  {
+   "time": "16:42",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "22:54",
+   "tide": "low",
+   "height_m": 0.7
+  }
+ ],
+ "2026-12-18": [
+  {
+   "time": "05:56",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "12:08",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "17:32",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "23:44",
+   "tide": "low",
+   "height_m": 0.8
+  }
+ ],
+ "2026-12-19": [
+  {
+   "time": "00:34",
+   "tide": "low",
+   "height_m": 1.0
+  },
+  {
+   "time": "06:46",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "12:58",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "18:22",
+   "tide": "high",
+   "height_m": 4.7
+  }
+ ],
+ "2026-12-20": [
+  {
+   "time": "01:24",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "07:36",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "13:48",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "19:12",
+   "tide": "high",
+   "height_m": 4.5
+  }
+ ],
+ "2026-12-21": [
+  {
+   "time": "02:14",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "08:26",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "14:38",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "20:02",
+   "tide": "high",
+   "height_m": 4.4
+  }
+ ],
+ "2026-12-22": [
+  {
+   "time": "03:04",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "09:16",
+   "tide": "high",
+   "height_m": 4.5
+  },
+  {
+   "time": "15:28",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "20:52",
+   "tide": "high",
+   "height_m": 4.4
+  }
+ ],
+ "2026-12-23": [
+  {
+   "time": "03:54",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "10:06",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "16:18",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "21:42",
+   "tide": "high",
+   "height_m": 4.3
+  }
+ ],
+ "2026-12-24": [
+  {
+   "time": "04:44",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "10:56",
+   "tide": "high",
+   "height_m": 4.5
+  },
+  {
+   "time": "17:08",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "22:32",
+   "tide": "high",
+   "height_m": 4.8
+  }
+ ],
+ "2026-12-25": [
+  {
+   "time": "05:34",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "11:46",
+   "tide": "high",
+   "height_m": 4.9
+  },
+  {
+   "time": "17:58",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "23:22",
+   "tide": "high",
+   "height_m": 4.5
+  }
+ ],
+ "2026-12-26": [
+  {
+   "time": "00:12",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "06:24",
+   "tide": "low",
+   "height_m": 0.5
+  },
+  {
+   "time": "12:36",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "18:48",
+   "tide": "low",
+   "height_m": 0.7
+  }
+ ],
+ "2026-12-27": [
+  {
+   "time": "01:02",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "07:14",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "13:26",
+   "tide": "high",
+   "height_m": 4.3
+  },
+  {
+   "time": "19:38",
+   "tide": "low",
+   "height_m": 0.7
+  }
+ ],
+ "2026-12-28": [
+  {
+   "time": "01:52",
+   "tide": "high",
+   "height_m": 4.5
+  },
+  {
+   "time": "08:04",
+   "tide": "low",
+   "height_m": 0.7
+  },
+  {
+   "time": "14:16",
+   "tide": "high",
+   "height_m": 4.9
+  },
+  {
+   "time": "20:28",
+   "tide": "low",
+   "height_m": 0.8
+  }
+ ],
+ "2026-12-29": [
+  {
+   "time": "02:42",
+   "tide": "high",
+   "height_m": 4.6
+  },
+  {
+   "time": "08:54",
+   "tide": "low",
+   "height_m": 0.8
+  },
+  {
+   "time": "15:06",
+   "tide": "high",
+   "height_m": 4.7
+  },
+  {
+   "time": "21:18",
+   "tide": "low",
+   "height_m": 0.4
+  }
+ ],
+ "2026-12-30": [
+  {
+   "time": "03:32",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "09:44",
+   "tide": "low",
+   "height_m": 0.9
+  },
+  {
+   "time": "15:56",
+   "tide": "high",
+   "height_m": 4.8
+  },
+  {
+   "time": "22:08",
+   "tide": "low",
+   "height_m": 0.9
+  }
+ ],
+ "2026-12-31": [
+  {
+   "time": "04:22",
+   "tide": "high",
+   "height_m": 4.5
+  },
+  {
+   "time": "10:34",
+   "tide": "low",
+   "height_m": 0.6
+  },
+  {
+   "time": "16:46",
+   "tide": "high",
+   "height_m": 4.4
+  },
+  {
+   "time": "22:58",
+   "tide": "low",
+   "height_m": 0.8
+  }
+ ]
+}
