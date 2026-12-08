@@ -1,4 +1,6 @@
+import os 
 import unittest
+from unittest import mock
 
 from thornbury.app import route
 
@@ -14,6 +16,11 @@ class RouteTests(unittest.TestCase):
 
     def test_unknown_day(self):
         self.assertEqual(route("/tides", {"date": ["2027-01-01"]})[0], 404)
+
+    def test_version_reports_the_build_and_the_environment(self):
+        settings = {"GIT_COMMIT": "4f2c9e1", "SITE_BANNER": "Staging"}
+        with mock.patch.dict(os.environ, settings):
+            self.assertEqual(route("/version", {}), (200, {"commit": "4f2c9e1", "banner": "Staging"}))
 
 
 if __name__ == "__main__":

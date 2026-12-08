@@ -17,6 +17,8 @@ def route(path, query):
         if times is None:
             return 404, {"error": f"no tide table for {day!r}"}
         return 200, {"date": day, "tides": times}
+    if path == "/version":
+        return 200, {"commit": os.environ.get("GIT_COMMIT", "dev"), "banner": os.environ.get("SITE_BANNER", "local")}
     return 404, {"error": "not found"}
 
 

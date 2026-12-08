@@ -1,0 +1,33 @@
+name: Deploy
+
+on:
+  workflow_call:
+    inputs:
+      environment:
+        required: true
+        type: string
+      image:
+        required: true 
+        type: string 
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest 
+    environment: ${{ inputs.environment }}
+    permissions:
+      packages: read
+    services:
+      app:
+        image: ${{ inputs.image }} 
+        credentials:
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+        ports:
+         - 8080:8080
+        env:
+          SITE_BANNER: ${{ vars.SITE_BANNER }}
+    steps:
+      - name: Smoke test the running image 
+        run: |
+          curl -fsS --retry 15 --retry-delay 1 --retry-all-errors http://localhost:8080/version | tee version.json
+          jq -e --arg c "$GITHUB_SHA" --arg b "${{ vars.SITE_BANNER }}" '.commit == $c and .banner == $b' version.json

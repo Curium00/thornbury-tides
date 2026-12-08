@@ -1,0 +1,33 @@
+name: Release 
+
+on:
+  push: 
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write 
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  image:
+    needs: test 
+    uses: ./.github/workflows/build-image.yml
+    with:
+      image: thornbury-tides
+
+  staging:
+    needs: image
+    uses: ./.github/workflows/deploy.yml 
+    with:
+      environment: staging
+      image: ${{ needs.image.outputs.ref }}
+
+  production:
+    needs: [image, staging]
+    uses: ./.github/workflows/deploy.yml
+    with:
+      environment: production
+      image: ${{ needs.image.outputs.ref }}
